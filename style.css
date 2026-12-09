@@ -1,14 +1,14 @@
-h1{
-  background:cyan;
-  border:1px solid black;
-}
-header{
-  display:flex;
-  align-items:center;
-  justify-content: space-between;
-}
 nav{
-  display:flex;
-  gap:10px;
-  text-decoration:none;
+    display:flex;
+    justify-content:center;
+    background:white;
+    border:2px  black;
+    margin:auto;
+    
 }
+a{
+    margin-right:40px;
+    text-decoration:none;
+    color:inherit;
+}
+html{scroll-behavior:smooth;}

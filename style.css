@@ -24,4 +24,24 @@ h1{
     50%{transform:translateY(5px);}
 }
 p{text-align:right}
+img{
+    width:50px;
+    height:60px;
+}
+div{
+    display:flex;
+    margin:auto;
+    align-items:center;
+}
+img{
+    margin-right:5px;
+}
+.textb{
+    margin-left:3px;
+    margin-right:15px;
+    color:blue;
+}
+input{
+    border-radius:5px;
+}
 

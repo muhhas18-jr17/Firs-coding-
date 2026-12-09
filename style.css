@@ -27,14 +27,12 @@ p{text-align:right}
 img{
     width:50px;
     height:60px;
+    margin-right:5px;
 }
 div{
     display:flex;
     margin:auto;
     align-items:center;
-}
-img{
-    margin-right:5px;
 }
 .textb{
     margin-left:3px;

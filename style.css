@@ -4,11 +4,13 @@ nav{
     background:white;
     border:2px  black;
     margin:auto;
-    
 }
 a{
     margin-right:40px;
     text-decoration:none;
     color:inherit;
 }
-html{scroll-behavior:smooth;}
+html{
+    scroll-behavior:smooth;
+    background:grey;
+    }

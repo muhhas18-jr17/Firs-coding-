@@ -1,12 +1,13 @@
 html{scroll-behavior:smooth;
-    background:grey;
+    background:white;
     }
 nav{
     display:flex;
     justify-content:center;
-    background:white;
+    background:blue;
     border:2px  black;
     margin:auto;
+    box-shadow:0 0 10px black;
 }
 a{
     margin-right:40px;
